@@ -3,26 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>registration form</title>
+ 
+   <title>registration form</title>
+
 </head>
 <body>
-    <style></style>
+    <body style="background-color:lightcoral;">
     <h1 align="center">Student Reatration Form</h1>
     <form action="">
-        <label>Roll no :</label><input type="text"><br><br>
-        <label >Student name :</label><input type=""><br><br>
-        <label >Father name :</label><input type=""><br><br>
-        <label >Date of birth :</label><input type=""><br><br>
-        <label >Mobile number :</label><input type=""><br><br>
+        <label>Roll no :</label><input type="text">
+        <br><br>
+        <div class="inline-inputs"><label >Student name :</label>
+            <input type="text" placeholder="first name" >
+         <input type="text" placeholder="Last name"></div>  <br>      
+            <label >Father name :</label><input type=""><br><br> 
+        <div class="inline-inputs"> <label >Date of birth :</label> 
+                <input type="text" placeholder="Day" style="width: 60px;">
+                <input type="text" placeholder="Month" style="width: 60px;">
+                <input type="text" placeholder="Year" style="width: 80px;">
+                <span>(DD-MM-YYYY)</span>
+            </div><br>
+            <div class="inline-inputs"><label>Mobile no. :</label>
+                <input type="text" value="+92" style="width: 50px;">
+                <input type="text" placeholder="Enter mobile no.">
+            </div><br><br>
         <label >Email id :</label><input type=""><br><br>
         <label >Password :</label><input type=""><br><br>
-        <label >Gender :</label><button type="radio">Male</button>
-        <button type="radio">Female</button><br><br>
-        <label >Department :</label><button type="checkbox">CSE</button>
+        <label >Gender :</label>
+        <input type="radio" id="Male" name="Gender" value="Male>
+        <label for="Male">Male</label>
+        <input type="radio" id="Female" name="Gender" value="Female>
+        <label for="Female">Female</label>
+
+        <br><br>
+        <label >Department :</label>
+        <input name="d" type="checkbox">CSE 
+        <input name="d" type="checkbox">IT 
+        <input name="d" type="checkbox">ECE
+        <input name="d" type="checkbox">Civil
+        <input name="d" type="checkbox">Mech
         <br><br>
         <label >course :</label><select><option>-----Select Curent Course------</option>
             <option value="">Programming</option></select><br><br>
-        <label >Student photo :</label><input type=""><br><br>
+         <label>Student photo :</label>
+            <input type="file" name="photo"><br><br>
         <label >City :</label><input type=""><br><br>
         <label >Address :</label><br><br><textarea rows="5" cols="30
         "></textarea><br><br>
